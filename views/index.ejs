@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лазенський Дім</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лазенський Дім — житловий комплекс у Яремче, Карпати</title>
+  <meta name="description" content="ЖК Лазенський Дім у серці Яремче. Планування 1–3 кімнат, вид на гори, готовність 2027 рік. Звʼязатися: +38 (095) 385-96-45">
+  <link rel="canonical" href="https://lazenskyj-dim.com/">
+  <meta property="og:title" content="Лазенський Дім — житловий комплекс у Яремче">
+  <meta property="og:description" content="Комфортні квартири поруч із природою Карпат.">
+  <!-- <meta property="og:image" content="https://lazenskyj-dim.com/img/og-image.jpg"> -->
+</head>
+<body> 
+  <header id="top" class="main-header text-white text-center">
+    <span class="d-block fs-4">Ідеальне поєднання комфорту, простору та мальовничих краєвидів Карпат</span>
+    <h1 class="display-4">Лазеньський Дім</h1>
+  </header>
+  
+  <!-- Radial Menu -->
+  <div class="radial-menu-container text-center my-4">
+    <div id="logo" class="logo position-relative d-inline-block pulse" onmouseover="showRadialMenu()" onmouseout="hideRadialMenu()">
+      <!-- <img src="/img/logo.png" alt="Company Logo" class="img-fluid"> -->
+      <div class="radial-menu position-absolute">
+        <a href="/appartment-layout" class="btn btn-light">Планування</a>
+        <a href="/about" class="btn btn-light">Про нас</a>
+        <a href="/contacts" class="btn btn-light">Контакти</a>
+        <a href="/news" class="btn btn-light">Новини</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Content sections -->
+  <div class="primary-content t-border container my-4">
+    <p class="intro fs-5">
+      Яремче — серце Карпатської природи та комфорту. Це одне з наймальовничіших міст України, де поєднуються гірські краєвиди, автентична архітектура та сучасна інфраструктура. Яремче відоме своїми водоспадами, лісовими стежками, гуцульськими традиціями та цілющим гірським повітрям.
+    </p>
+
+    <!-- Bootstrap Carousel -->
+    <div id="wildlifeCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/img/building-1.jpg" alt="Building Image 1" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-2.jpg" alt="Building Image 2" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-3.jpg" alt="Building Image 3" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-4.jpg" alt="Building Image 4" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-5.jpg" alt="Building Image 5" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-6.jpg" alt="Building Image 6" class="d-block w-100 tall-image">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-7.jpg" alt="Building Image 7" class="d-block w-100">
+        </div>
+        <div class="carousel-item">
+          <img src="/img/building-8.jpg" alt="Building Image 8" class="d-block w-100">
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#wildlifeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Попереднє</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#wildlifeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Наступне</span>
+      </button>
+    </div>
+
+    <p class="intro fs-5 mt-4">
+      Наш житловий комплекс розташований у самому центрі цієї краси — ідеальне місце для тих, хто прагне гармонії з природою, не жертвуючи комфортом. Зимою — лижі та засніжені вершини, влітку — походи, річки та тиша лісу.
+    </p>
+  </div><!-- End .primary-content -->
+
+  <footer class="main-footer text-center py-3">
+    <p>&copy; <%= new Date().getFullYear() %> Лазенський Дім. Всі права захищено. 
+      <a href="/terms">Умови використання</a>
+    </p>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+  <script>
+    let timer;
+
+    function showRadialMenu() {
+      clearTimeout(timer); // Clear any existing hide timers
+      const radialMenu = document.querySelector('.radial-menu');
+      radialMenu.classList.add('show');
+    }
+
+    function hideRadialMenu() {
+      timer = setTimeout(() => {
+        const radialMenu = document.querySelector('.radial-menu');
+        radialMenu.classList.remove('show');
+      }, 500); // Delay before starting to fade out
+    }
+  </script>
+</body>
+</html>

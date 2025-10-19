@@ -1,0 +1,377 @@
+/* Web Fonts -------------------- */
+@font-face {
+  font-family: 'Abolition Regular';
+  src: url('../fonts/abolition-regular-webfont.eot');
+  src: url('../fonts/abolition-regular-webfont.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/abolition-regular-webfont.woff') format('woff'),
+       url('../fonts/abolition-regular-webfont.ttf') format('truetype');
+}
+
+/* Base Styles -------------------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #fff;
+  margin: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+
+  /* Layering the gradient over the image */
+  background: 
+    linear-gradient(rgba(17, 77, 17, 0.5), rgba(240, 125, 10, 0.5)),
+    url('../img/mountains.jpg') no-repeat center center fixed;
+  
+  /* Ensuring the image covers the entire screen */
+  background-size: cover;
+  padding: 0;
+}
+
+.display-4 {
+  color: #434a52;
+}
+
+h1, h2 {
+  font-family: 'Abolition Regular', Helvetica, Arial, sans-serif;
+}
+
+h1 {
+  font-size: 5rem;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: normal;
+  line-height: 1.3;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, .8);
+  margin: 12px 0 0;
+}
+
+h2 {
+  font-size: 3.3125em;
+  font-weight: normal;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.25em;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 1.7em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  /* margin-bottom: 20px; */
+  border-radius: 10px;
+}
+
+ul, ol {
+  margin: 30px 0;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Pseudo-classes ------------------ */
+a {
+  color: lightblue;
+  text-decoration: none;
+}
+
+a:visited {
+  color: lightblue;
+}
+
+a:hover {
+  color: lightcoral;
+}
+
+a:active {
+  color: lightcoral;
+}
+
+/* Main Styles --------------------- */
+.main-header,
+.primary-content,
+.secondary-content,
+.main-footer {
+  background-color: transparent; /* Inherit from body */
+  margin: 0;
+  border: 0;
+  text-align: center;
+}
+
+.main-header {
+  padding-top: 50px;
+  padding-bottom: 0;
+  height: 200px;
+}
+
+.primary-content {
+  padding: 25px 0 95px 0;
+}
+
+/* Layout Styles ------------------ */
+.primary-content, 
+.secondary-content {
+  width: 75%;
+  margin: auto;
+  max-width: 960px;
+  padding: 0 50px;
+}
+
+
+.title {
+  color: white;
+  font-size: 1.625rem;
+  letter-spacing: .065em;
+  font-weight: 200;
+  border-bottom: 2px solid;
+  padding-bottom: 10px;
+}
+
+.intro {
+  font-size: 1.25em;
+  line-height: 1.6;
+  padding-top: 25px;
+}
+
+
+
+.secondary-content {
+  padding: 80px 0 70px 0;
+  border-bottom: 2px solid #dfe2e6;
+}
+
+.callout {
+  font-size: 1.25em;
+  border-bottom: 3px solid;
+  padding: 0 9px 3px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.main-footer {
+  padding: 60px 0;
+}
+
+
+
+/* Carousel & Images ------------------ */
+.wildlife {
+  position: relative;
+  color: white;
+  text-align: center;
+  margin: 60px 0;
+  border-top: 10px solid #ffa949;
+  background-size: cover;
+  box-shadow: inset 0 0 50px 10px rgba(0, 0, 0, .8);
+  border-radius: 10px;
+}
+
+.carousel-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  max-height: 480px /* Adjust this to your preferred maximum height for larger screens */
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    max-height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-item img {
+    max-height: 200px; /* Further adjust for mobile screens */
+  }
+}
+
+
+
+button.prev, button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button.prev:hover, button.next:hover {
+  background-color: rgba(255, 255, 255, 0.7);
+  color: #434a52;
+}
+
+.terms {
+  position: relative;
+  color: white;
+  text-align: center;
+  margin: 60px 0;
+  /* border-top: 10px solid #ffa949; */
+  background-size: cover;
+  /* box-shadow: inset 0 0 50px 10px rgba(0, 0, 0, .8); */
+  /* border-radius: 10px; */
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.terms-header {
+  font-size: 2em;
+  font-weight: normal;
+  line-height: 1.1;
+  /* margin-bottom: 1rem; */
+}
+
+.terms-p1 {
+  font-size: 2em;
+  margin-bottom: 50px;
+}
+
+/* logo */
+#logo {
+  width: 125px;
+  height: 125px; /* Ensure a fixed height for a balanced circular shape */
+  margin: 50px;
+  cursor: pointer;
+  position: relative;
+  display: inline-block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  background-image: url('../img/logo3.png'); /* Replace with your image URL */
+  background-size:cover; /* Ensures the image covers the entire area */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents repeating the image */
+}
+
+#logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+  border: 2px solid #f8d7da;
+}
+
+/* Pulse animation for regular attention */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  }
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+  }
+}
+
+#logo.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Radial Menu */
+.radial-menu {
+  display: block; /* Keep it block for positioning, control visibility via opacity */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  transform: translate(-50%, -50%);
+  opacity: 0; /* Initially hidden */
+  transition: opacity 0.5s ease; /* Smooth transition for fade effect */
+  pointer-events: none; /* Prevent interaction when not visible */
+}
+
+.radial-menu.show {
+  opacity: 1; /* Show the menu with full opacity */
+  pointer-events: auto; /* Enable interaction when visible */
+}
+
+
+.radial-menu a {
+  display: block;
+  position: absolute;
+  width: auto;
+  height: 20;
+  line-height: 20px;
+  text-align: center;
+  transition: transform 2s ease;
+  background-color: transparent; /* Ensure transparent background */
+  color: #ffffff; /* Set any color for the text, e.g., black */
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.radial-menu a:nth-child(1) {
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -100%);
+}
+
+.radial-menu a:nth-child(2) {
+  top: 50%;
+  left: 100%;
+  transform: translate(0, -50%);
+}
+
+.radial-menu a:nth-child(3) {
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+
+.radial-menu a:nth-child(4) {
+  top: 50%;
+  left: 0;
+  transform: translate(-100%, -50%);
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    margin: 0 5px;
+}
+
+/* Media Queries -------------------- */
+@media (max-width: 1024px) {
+  .primary-content, .secondary-content {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .primary-content, .secondary-content {
+    width: 100%;
+    padding: 20px;
+  }
+  
+  .main-header {
+    max-height: 380px;
+    padding: 50px 25px 0;
+  }
+  
+  .title {
+    font-size: 1.3rem;
+    border: none;
+  }
+  
+  h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+  }
+  
+  .main-footer {
+    padding: 20px 0;
+  }
+}
