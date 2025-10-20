@@ -279,6 +279,11 @@ button.prev:hover, button.next:hover {
   animation: pulse 2s infinite;
 }
 
+#radial-menu-container {
+  margin-top: 50px !important;
+  margin-bottom: 50px !important;
+
+
 /* Radial Menu */
 .radial-menu {
   display: block; /* Keep it block for positioning, control visibility via opacity */
